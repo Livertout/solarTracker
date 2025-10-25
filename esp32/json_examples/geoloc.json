@@ -1,0 +1,26 @@
+{
+    "location": {
+        "latitude": "45.49289",
+        "longitude": "0.71529"
+    },
+    "date": "2025-04-19",
+    "current_time": "23:00:21.719",
+    "sunrise": "07:04",
+    "sunset": "20:48",
+    "sun_status": "-",
+    "solar_noon": "13:56",
+    "day_length": "13:44",
+    "sun_altitude": -20.638706434982812,
+    "sun_distance": 150139453.67423043,
+    "sun_azimuth": 313.3834303740183,
+    "moonrise": "02:47",
+    "moonset": "10:36",
+    "moon_status": "-",
+    "moon_altitude": -42.481923910513771,
+    "moon_distance": 391967.86430529103,
+    "moon_azimuth": 87.577534754027909,
+    "moon_parallactic_angle": -52.062456573761217,
+    "moon_phase": "LAST_QUARTER",
+    "moon_illumination_percentage": "-62.20",
+    "moon_angle": 255.87967828759162
+}

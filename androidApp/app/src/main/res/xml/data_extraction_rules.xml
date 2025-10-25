@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Empêche les données sensibles d’être sauvegardées -->
+    <exclude domain="sharedpref" path=".*credentials.*" />
+    <exclude domain="file" path=".*\\.log" />
+
+    <!-- Inclure le reste des fichiers partagés -->
+    <include domain="sharedpref" path=".*" />
+    <include domain="database" path=".*" />
+    <include domain="file" path=".*" />
+</data-extraction-rules>

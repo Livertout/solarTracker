@@ -1,0 +1,69 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    tools:context=".MainActivity">
+
+    <Switch
+        android:id="@+id/mode_toggle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textOn="Mode Auto"
+        android:textOff="Mode Manuel"
+        android:checked="true"
+        android:layout_centerHorizontal="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="100dp" />
+
+    <!-- Espace vide pour descendre les flèches -->
+    <View
+        android:id="@+id/vertical_spacer"
+        android:layout_width="1dp"
+        android:layout_height="200dp"
+        android:layout_below="@id/mode_toggle" />
+
+    <!-- Haut -->
+    <Button
+        android:id="@+id/btn_up"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:text="↑"
+        android:enabled="false"
+        android:layout_below="@id/vertical_spacer"
+        android:layout_centerHorizontal="true" />
+
+    <!-- Gauche -->
+    <Button
+        android:id="@+id/btn_left"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:text="←"
+        android:enabled="false"
+        android:layout_below="@id/btn_up"
+        android:layout_toStartOf="@id/btn_up"
+        android:layout_marginEnd="24dp" />
+
+    <!-- Droite -->
+    <Button
+        android:id="@+id/btn_right"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:text="→"
+        android:enabled="false"
+        android:layout_below="@id/btn_up"
+        android:layout_toEndOf="@id/btn_up"
+        android:layout_marginStart="24dp" />
+
+    <!-- Bas -->
+    <Button
+        android:id="@+id/btn_down"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:text="↓"
+        android:enabled="false"
+        android:layout_below="@id/btn_left"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp" />
+</RelativeLayout>

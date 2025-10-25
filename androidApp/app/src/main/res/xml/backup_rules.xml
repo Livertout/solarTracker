@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclure les fichiers sensibles comme les logs ou credentials -->
+    <exclude domain="sharedpref" path="credentials.xml" />
+    <exclude domain="file" path=".*\\.log" />
+
+    <!-- Inclure tout le reste -->
+    <include domain="sharedpref" path="." />
+    <include domain="database" path="." />
+    <include domain="file" path="." />
+</full-backup-content>
